@@ -21,7 +21,7 @@ Open the script.js file.
 
 Replace the placeholder value of the apiKey constant with your actual OpenWeatherMap API key.
 
-const apiKey = 'YOUR_6CA6DFBD605B178BD59C921E4FC88ABF_HERE';
+const apiKey = 'YOUR_HERE';
 
 How to Run
 Open in VS Code: Open the project folder in Visual Studio Code.
@@ -33,5 +33,6 @@ If you don't have it, install the "Live Server" extension from the VS Code marke
 Right-click on the index.html file in the explorer.
 
 Select "Open with Live Server".
+
 
 Your default web browser will open, and the weather app will be running.
